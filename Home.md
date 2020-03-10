@@ -1,5 +1,7 @@
 欢迎来到 SotapWiki 的帮助贡献页面。为了让更多的玩家能够参与到完善 Wiki 的进程中，我们开放了此教程，以帮助那些先前并没有任何 Wiki 编写经验的玩家轻松上手。
 
+![](https://mcsunrise.oss-cn-qingdao.aliyuncs.com/sunrise5.png)
+
 在开始阅读之前，请确保：
 
 - 您是 SoTap 玩家且对 SoTap 服务器有一定的了解（至少对主服要有了解）；
